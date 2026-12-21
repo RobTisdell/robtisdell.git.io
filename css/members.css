@@ -258,3 +258,54 @@
 	font-size: clamp(1.25rem, 1.5vw + 0.25rem, 2.25rem);
 	font-weight: bold;
 }
+
+.award_container {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+	align-items: flex-start;
+	gap: 2vh;
+	border: 1px solid rgb(var(--primary-border-color));
+	padding: clamp(10px, 1vw, 15px);
+	margin-bottom: clamp(20px, 1.5vh, 30px);
+	border-radius: 8px;
+	background-color: rgba(var(--content-box-background-color), 0.667);
+}
+
+.award_container .awards_box {
+	width: clamp(8rem, 12vw, 20rem);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-right: 2vw;
+}
+
+.award_container .awards_box a {
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	background-color: rgba(var(--nav-background-color-normal), 0.667);
+	border-radius: 8px;
+	border: 1px solid rgb(var(--primary-border-color));
+	padding: 3px;
+}
+
+.award_container .awards_box a img {
+	border-radius: 8px;
+	object-fit: contain;
+	max-width: 100%;
+	max-height: 100%;
+	border: 1px solid rgb(var(--primary-border-color));
+}
+
+.awards_box a:hover {
+	transition: .3s;
+	background-color: rgba(var(--nav-background-color-hover), 0.667);
+	border-radius: 8px;
+	border: 1px solid rgb(var(--nav-link-hover-color));
+}
+
+.awards_box a:hover img {
+	transition: .3s;
+	border: 1px solid rgb(var(--nav-link-hover-color));
+}

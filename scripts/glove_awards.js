@@ -44,22 +44,22 @@
 				return
 			}
 
+			let recipientHtml = ''
+
 			// Generate HTML for the former titleholders.
 			recipients.forEach(recipient => {
-				const recipientHtml = `
-					<div class="divided_boxes">
-						<div class="staffpictures">
-							<a href="#" class="image-link"><img src="img/gloveawardrecipients/Thumbnails/${recipient.Image}" alt="${recipient.Name}"></a>
+				recipientHtml += `
+						<div class="awards_box">
+							<a href="#" class="image-link"><img src="img/gloveawardrecipients/Thumbnails/${recipient.Image}" alt="${recipient.Name}">
+							<b>${recipient.Name}</b>${recipient.Year}</a>
 						</div>
-						<div class="staff-box">
-							<span class="staff-name"><b>${recipient.Name} - ${recipient.Year}</b></span>
-							<span class="staff-description">${recipient.Description}</span>
-						</div>
-					</div>
 				`
-				// Append generated HTML to page.
-				gloveAwardList.innerHTML += recipientHtml
 			})
+
+			bodyHTML = `<div class="award_container">` + recipientHtml + `</div>`
+
+			// Append generated HTML to page.
+			gloveAwardList.innerHTML = bodyHTML
 
 		// Handle any other miscellaneous errors that could arise.
 		} catch (error) {
