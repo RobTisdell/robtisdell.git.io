@@ -12,7 +12,7 @@
 	"Name": "Providence Eagle",
 	"URL": "http://providenceeagle.com/",
 	"Logo": "providence_eagle.jpg",
-	"Category": "Cruis\u00ADin' Grounds"
+	"Category": "LGBTQ+ Social Spaces"
 },
 
 {
@@ -20,7 +20,7 @@
 	"Name": "Eagle's Nest",
 	"URL": "https://www.facebook.com/Providencehealthclub/",
 	"Logo": "ealges_nest.jpg",
-	"Category": "Cruis\u00ADin' Grounds"
+	"Category": "LGBTQ+ Social Spaces"
 },
 
 {
@@ -61,6 +61,208 @@
 	"URL": "https://www.hausofcodec.org/",
 	"Logo": "haus_of_codec.png",
 	"Category": "Sup\u00ADport"
+},
+
+{
+	"ID": "affiliate_9",
+	"Name": "Bay State Marauders",
+	"URL": "https://www.baystatemarauders.org/",
+	"Logo": "bay_state_marauders.avif",
+	"Category": "Clubs & Com\u00ADmu\u00ADni\u00ADty"
+},
+
+{
+	"ID": "affiliate_10",
+	"Name": "Harbor Masters of Maine",
+	"URL": "http://www.harbormastersofmaine.com/",
+	"Logo": "harbor_masters.png",
+	"Category": "Clubs & Com\u00ADmu\u00ADni\u00ADty"
+},
+
+{
+	"ID": "affiliate_11",
+	"Name": "Northeast Ursamen",
+	"URL": "http:/https://www.ursamen.org/",
+	"Logo": "northeast_ursamen.png",
+	"Category": "Clubs & Com\u00ADmu\u00ADni\u00ADty"
+},
+
+{
+	"ID": "affiliate_12",
+	"Name": "Mass Bears and Cubs",
+	"URL": "https://www.massbearsandcubs.org/",
+	"Logo": "mass_bears_and_cubs.png",
+	"Category": "Clubs & Com\u00ADmu\u00ADni\u00ADty"
+},
+
+{
+	"ID": "affiliate_13",
+	"Name": "168 York Street Cafe",
+	"URL": "https://168yorkstcafe.com/",
+	"Logo": "york_st_cafe.png",
+	"Category": "LGBTQ+ Social Spaces"
+},
+
+{
+	"ID": "affiliate_14",
+	"Name": "Chez Est",
+	"URL": "https://chezest.com/",
+	"Logo": "chez.png",
+	"Category": "LGBTQ+ Social Spaces"
+},
+
+{
+	"ID": "affiliate_15",
+	"Name": "Vice Bar",
+	"URL": "https://www.viceworcester.com/",
+	"Logo": "vice.jpg",
+	"Category": "LGBTQ+ Social Spaces"
+},
+
+{
+	"ID": "affiliate_16",
+	"Name": "Leather Daddy Skin Company",
+	"URL": "https://leatherdaddyskin.com",
+	"Logo": "leather_daddy_skin_care.png",
+	"Category": "Gear"
+},
+
+{
+	"ID": "affiliate_17",
+	"Name": "Burly Shirts",
+	"URL": "https://www.burlyshirts.com",
+	"Logo": "burly_shirts.webp",
+	"Category": "Gear"
+},
+
+{
+	"ID": "affiliate_17",
+	"Name": "Nasty Pig",
+	"URL": "https://https://store.nastypig.com/",
+	"Logo": "nasty_pig.png",
+	"Category": "Gear"
+},
+
+{
+	"ID": "affiliate_18",
+	"Name": "Oxballs",
+	"URL": "https://https://oxballs.com/",
+	"Logo": "oxballs.webp",
+	"Category": "Gear"
+},
+
+{
+	"ID": "affiliate_19",
+	"Name": "Spunk Lube",
+	"URL": "https://spunklube.com",
+	"Logo": "spunk_lube.jpg",
+	"Category": "Gear"
+},
+
+{
+	"ID": "affiliate_20",
+	"Name": "Mr. S Leather",
+	"URL": "https://https://www.mr-s-leather.com",
+	"Logo": "mr_s_leather.jpg",
+	"Category": "Gear"
+},
+
+{
+	"ID": "affiliate_21",
+	"Name": "The Leatherman",
+	"URL": "https://www.theleatherman.com/",
+	"Logo": "the_leatherman.png",
+	"Category": "Gear"
+},
+
+{
+	"ID": "affiliate_22",
+	"Name": "Northbound Leather",
+	"URL": "https://www.theleatherman.com/",
+	"Logo": "northbound_leather.jpg",
+	"Category": "Gear"
+},
+
+{
+	"ID": "affiliate_23",
+	"Name": "Mid-Atlantic Leather",
+	"URL": "https://www.leatherweekend.org/",
+	"Logo": "mid_atlantic_leather.jpg",
+	"Category": "Week\u00ADend Fun"
+},
+
+{
+	"ID": "affiliate_24",
+	"Name": "International Mr. Leatherr",
+	"URL": "https://www.imlbb.com/",
+	"Logo": "iml.png",
+	"Category": "Week\u00ADend Fun"
+},
+
+{
+	"ID": "affiliate_25",
+	"Name": "International Ms. Leather",
+	"URL": "https://www.imslbb.com/",
+	"Logo": "imsl.jpg",
+	"Category": "Week\u00ADend Fun"
+},
+
+{
+	"ID": "affiliate_26",
+	"Name": "Boston Pride",
+	"URL": "https://www.bostonprideforthepeople.org/",
+	"Logo": "boston_pride.png",
+	"Category": "Week\u00ADend Fun"
+},
+
+{
+	"ID": "affiliate_27",
+	"Name": "Providence Pride",
+	"URL": "https://prideri.org/",
+	"Logo": "rhode_island_pride.png",
+	"Category": "Week\u00ADend Fun"
+},
+
+{
+	"ID": "affiliate_28",
+	"Name": "AIDS Support Group of Cape Cod",
+	"URL": "https://www.asgcc.org/",
+	"Logo": "AIDS_support_of_Cape_Cod.jpg",
+	"Category": "Sup\u00ADport"
+},
+
+{
+	"ID": "affiliate_29",
+	"Name": "AIDS Care Ocean State",
+	"URL": "https://aidscareos.org/",
+	"Logo": "AIDS_care_ocean_state.png",
+	"Category": "Sup\u00ADport"
+},
+
+{
+	"ID": "affiliate_30",
+	"Name": "Trans Health",
+	"URL": "https://https://transhealth.org/",
+	"Logo": "trans_health.png",
+	"Category": "Sup\u00ADport"
+},
+
+{
+	"ID": "affiliate_31",
+	"Name": "Fenway Health",
+	"URL": "https://fenwayhealth.org/",
+	"Logo": "fenway_health.png",
+	"Category": "Sup\u00ADport"
+},
+
+{
+	"ID": "affiliate_32",
+	"Name": "Seven Hills Behavioral Health",
+	"URL": "https://www.sevenhills.org/",
+	"Logo": "seven_hills.png",
+	"Category": "Sup\u00ADport"
 }
+
+
 
 ]
