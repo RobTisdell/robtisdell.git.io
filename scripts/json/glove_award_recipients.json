@@ -3,31 +3,31 @@
 	"ID": "glove_0",
 	"Name": "Rene Beaudoin",
 	"Year": 2001,
-	"Image": "dude1.jpg",
+	"Image": "ReneBeaudoin.jpg",
 	"Description": ""
 	},
 
 	{
 	"ID": "glove_1",
-	"Name": "Don Costanzo?",
+	"Name": "Don Costanzo",
 	"Year": 2002,
-	"Image": "dude1.jpg",
+	"Image": "DonCostanzo.jpg",
 	"Description": ""
 	},
 	
 	{
 	"ID": "glove_2",
-	"Name": "Lederlied of CT Pete?",
+	"Name": "Lederlied of CT (Pete)",
 	"Year": 2003,
-	"Image": "dude1.jpg",
+	"Image": "Lederlied.jpg",
 	"Description": ""
 	},
 
 	{
 	"ID": "glove_3",
-	"Name": "Tim Starky",
+	"Name": "Tim Starkey",
 	"Year": 2009,
-	"Image": "dude1.jpg",
+	"Image": "TimStarkey.jpg",
 	"Description": ""
 	},
 
@@ -99,7 +99,7 @@
 	"ID": "glove_12",
 	"Name": "Jay Falcon",
 	"Year": 2015,
-	"Image": "dude1.jpg",
+	"Image": "JayFalcon.jpg",
 	"Description": ""
 	},
 
