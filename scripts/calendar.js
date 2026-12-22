@@ -137,7 +137,16 @@
 						}
 					eventHtml += `</div>`
 					if (dayEvents[0].Host !== "FLAG") {
-						eventHtml += `<div class="host"><br>Hosted by:<br><a href="${dayEvents[0].Site}" target="_blank">${dayEvents[0].Host}</a></div>
+						eventHtml += `<div class="host"><br>Hosted by:<br>`
+						
+						if (dayEvents[0].Site !== "") {
+							eventHtml +=`<a href="${dayEvents[0].Site}" target="_blank">${dayEvents[0].Host}</a>`
+						}
+						else {
+							eventHtml += `${dayEvents[0].Host}`
+						}
+
+						eventHtml +=`</div>
 						<div class="event-summary-mobile"><span class="single-day">&#11044;</span></div>`
 					}
 					else {

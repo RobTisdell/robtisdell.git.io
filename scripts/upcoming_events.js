@@ -197,8 +197,8 @@
 			// We need these three variables to hold the HTML output for events.  Since Jim wants to split events on the desktop site into two columns (One for events and one for normal meetings), we need those two variables.  Since mobile doesn't have enough physical screen space for this to work, that needs its own variable that contains everything.
 			
 			let mobileHTML = ""
-			let eventHTML = `<div class="meeting-category"><p class="meeting-header">FLAG Social Meetings</p>`
-			let meetingHTML = `<div class="event-category"><p class="event-header">FLAG Events</p>`
+			let meetingHTML = `<div class="meeting-category"><p class="meeting-header">FLAG Social Meetings</p>`
+			let eventHTML = `<div class="event-category"><p class="event-header">FLAG Events</p>`
 
 			// This goes through each event by sifting through what events have multiple days, single days, multiple parts, or single parts and generates HTML based on what's what.  Anything that has more than one part and/or days has some logic handling for formatting.
 
@@ -251,7 +251,7 @@
 					if (event.Type === "FLAG Meeting") {
 						meetingHTML += `<div class="event_boxes" id="event-${event.ID}">
 					<div class="event_flyer">
-					<a href="#" class="image-link"><img src="/${event.Flyer}" alt="${event.Name} flyer preview"></a></div>
+					<a href="#" class="image-link"><img src="${event.Flyer}" alt="${event.Name} flyer preview"></a></div>
 					<div class="event_description">
 						<strong>Event:</strong><br>${event.Name}<br><br>
 						<strong>Date:</strong><br>${formatDate(event.StartDate)}<br><br>

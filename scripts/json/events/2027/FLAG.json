@@ -1,0 +1,289 @@
+[
+	{
+	"ID": "2027_Event_1",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-01-10",
+	"Part": [
+		{
+			"PartID": "2027_Event_1_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+	{
+	"ID": "2027_Event_2",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-02-28",
+	"Part": [
+		{
+			"PartID": "2027_Event_2_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+	{
+	"ID": "2027_Event_3",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-03-14",
+	"Part": [
+		{
+			"PartID": "2027_Event_3_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+	{
+	"ID": "2027_Event_4",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-04-11",
+	"Part": [
+		{
+			"PartID": "2027_Event_4_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+	{
+	"ID": "2027_Event_5",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-05-16",
+	"Part": [
+		{
+			"PartID": "2027_Event_5_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+		{
+	"ID": "2027_Event_6",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-07-11",
+	"Part": [
+		{
+			"PartID": "2027_Event_6_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+	{
+	"ID": "2027_Event_7",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-09-19",
+	"Part": [
+		{
+			"PartID": "2027_Event_7_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+	{
+	"ID": "2027_Event_8",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-10-10",
+	"Part": [
+		{
+			"PartID": "2027_Event_8_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+
+	{
+	"ID": "2027_Event_9",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-11-07",
+	"Part": [
+		{
+			"PartID": "2027_Event_9_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+	{
+	"ID": "2027_Event_10",
+	"Name": "FLAG Social & Business Meeting",
+	"Type": "FLAG Meeting",
+	"Image": "no_banner.png",
+	"Flyer": "no_flyer.png",
+	"Description": "FLAG meetup and social event! Bring some snacks and games!",
+	"Host": "FLAG",
+	"Site": "http://fitslikeaglove.org/",
+	"Days": 1,
+	"StartDate": "2027-12-12",
+	"Part": [
+		{
+			"PartID": "2027_Event_10_Part_1",
+			"StartTime": "12:00",
+			"EndTime": "5:00",
+			"Location": {
+				"Place": "Eagle's Nest",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "257 Weybosset St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	},
+
+	{
+	"ID": "2027_Event_11",
+	"Name": "Gear for Good 2",
+	"Type": "Charity drive",
+	"Image": "no_banner.png",
+	"Flyer": "gear_for_good_2.jpg",
+	"Description": "Social event and clothing drive! Please consider bringing some new socks, gloves, underwear, or gently used overwear!",
+	"Host": "Ms. New England Leather 2026 & CT Bear 2026",
+	"Site": "",
+	"Days": 1,
+	"StartDate": "2027-01-23",
+	"Part": [
+		{
+			"PartID": "2027_Event_11_Part_1",
+			"StartTime": "19:30",
+			"EndTime": "21:30",
+			"Location": {
+				"Place": "Providence Eagle",
+				"URL": "https://www.facebook.com/Providencehealthclub/",
+				"Address": "124 Snow St, Providence RI"
+				}
+		}
+	],
+	"Timezone":  "America/New_York"
+	}
+	
+]

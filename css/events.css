@@ -82,13 +82,18 @@ p.meeting-header {
 	text-indent: 0;
 }
 
+.events {
+	flex: 1;
+	order: 2;
+	margin-left: auto;
+}
+
 .meetings {
+	margin-right: auto;
+	order: 1;
 	flex: 1;
 }
 
-.events {
-	flex: 1;
-}
 
 @media (max-width: 800px) {
 	.meetings {

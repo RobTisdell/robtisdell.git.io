@@ -164,9 +164,14 @@ window.openDayModal = function(dayEvents, selectedDate) {
 				class="day-modal-view-event"
 				data-event-id="${event.ID}">
 				${event.Name}
-			</a>  - Hosted by: <a href="${event.Site}">${event.Host}</a>
-			<br>
-		`
+			</a>`
+			if (event.Site !== "" || !event.Site !== "None") {
+				html += `- Hosted by: <a href="${event.Site}" target="_blank">${event.Host}</a>`
+			}
+			else {
+				html += `- Hosted by: ${event.Host}`
+			}
+			html += `<br>`
 		}
 
 		if (event.Host === "FLAG") {
@@ -188,26 +193,33 @@ window.openDayModal = function(dayEvents, selectedDate) {
 	EventModal.style.display = 'flex'
 }
 
+let listHTML = ``
+
 window.openEventModal = function (eventData) {
 		// This generates a basic list if the event in question is exactly 1 day and exactly 1 event.  These are so simple that they don't need much explaining.
 		if (!eventData.Days || eventData.Days && eventData.Part.length === 1) {
-		ModalContent.innerHTML = `
+		 listHTML += `
 			<span class = "close-button">&times</span>
 			<div class="contentist">
 				<div class="smalleventcolumn">
 					<img src="${eventData.Image || 'default.png'}">
 				</div>
 			<ul>
-				<li><strong>Event:</strong> ${eventData.Name}</li>
-				<li><strong>Hosted by:</strong> <a href="${eventData.Site}" target="_blank">${eventData.Host}</a></li>
-				<li><strong>Date:</strong> ${eventData.StartDate}</li>
+				<li><strong>Event:</strong> ${eventData.Name}</li>`
+				if (!eventData.Site || eventData.Site === "None") {
+					listHTML += `<li><strong>Hosted by:</strong> ${eventData.Host}</a></li>`
+				}
+				else {
+					listHTML += `<li><strong>Hosted by:</strong> <a href="${eventData.Site}" target="_blank"}">${eventData.Host}</a></li>`
+				}
+			listHTML +=`<li><strong>Date:</strong> ${eventData.StartDate}</li>
 				<li><strong>Time:</strong> ${formatTime(eventData.Part[0].StartTime)} - ${formatTime(eventData.Part[0].EndTime)}</li>
 				<li><strong>Where:</strong> ${displayLocation(eventData.Part[0].Location.Place, eventData.Part[0].Location.URL)}</li>
 			</ul>
 		`}
 		// This is where that big stupid helper function is used. This is for the complex events.
 		else {
-		ModalContent.innerHTML = `
+		listHTML += `
 			<span class="close-button">&times</span>
 			<div class = "contentlist">
 			 		<div class="smalleventcolumn">
@@ -219,6 +231,9 @@ window.openEventModal = function (eventData) {
 			</div>
 			`
 		}
+
+		ModalContent.innerHTML = listHTML
+		listHTML = ``
 		EventModal.style.display = 'flex'
 
 		// I had to rely a lot on generative chat models for this segment, unfortunately.  I didn't know how to animate stuff and the one explanation I found didn't really have a good "Here's how to deal with your complexities".  And I really just needed the list to not populate while being jarring to see. Given more months I could have figured something out, but this was done at the point where most everything else was set and this needed to just be finished.  I am at least commenting on how it works for my own future reference at least.
