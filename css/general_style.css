@@ -5,7 +5,7 @@
 }
 
 /* Variables!  Glorious! */
-/* Entire site's colors & font sizing can be changed from here.
+/* Almost the entire site's colors & font sizing can be changed from here.
 Primary definitions are the default for top-level content.
 content-box definitions are the default for anything contained
 within bounded boxes inside the main page, such as the staff boxes.
@@ -13,6 +13,8 @@ nav-definitions are for any navigational elements (Sidenav, topnav, buttons with
 Note that staff image highlights inherit nav colors, and that affiliates is a slightly off amalgamation
 of different variables.  Transparency is definied when called in other CSS sheets.
 All CSS files refer to these.  I'll say explicitly what uses these in case anyone wants to change the theming.
+
+Note that the only thing that does not use variables is the age content warning page.  That's the *only* page that uses the red and green highlights for buttons.  Unless and until something comes up that warrants the need for those to have variables, those will just be defined there.
 */
 :root {
 	--primary-font-color: 170, 187, 204;
@@ -192,10 +194,10 @@ body::before {
 .wrapper .content a {
 	color: rgb(var(--primary-link-color));
 	text-decoration: underline;
+	transition: .3s;
 }
 
 .wrapper .content a:hover {
-	transition: .3s;
 	color: rgb(var(--primary-link-hover-color));
 }
 
@@ -204,6 +206,10 @@ body::before {
 		margin-left: 2rem;
 		margin-right: 2rem;
 	}
+
+	.warning {
+	width: 50vw;
+	}
 }
 
 @media (max-width: 800px) {
@@ -211,11 +217,16 @@ body::before {
 	margin-left: 1vw;
 	margin-right: 1vw;
 	}
+
+	.warning {
+	width: 80vw;
+	}
 }
 
 /* Styling for pages where the primary goal is to provide links (Affiliates & Documents at the time of this writing. */
 
 .link-container {
+	transition: .3s;
 	margin-top: 2vh;
 	height: 9vh;
 	display: flex;
@@ -243,7 +254,85 @@ body::before {
 }
 
 .link-container:hover {
-	transition: .3s;
 	border-bottom: 5px solid;
 	border-bottom-color: rgb(var(--nav-background-color-hover));
+}
+
+.warning-block {
+	position: fixed;
+	inset: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	background-color: rgba(0, 0, 0, 0.867);
+	z-index: 10;
+}
+
+.warning {
+	border: 5px solid rgb(var(--primary-border-color));
+	background-color: rgb(var(--primary-background-color));
+	border-radius: 10px;
+	padding: 2vw;
+}
+
+.warning p {
+	font-size: clamp(1.25rem, 1.5vw + 0.25rem, 2.25rem);
+	margin-bottom: 2rem;
+	margin-left: 2rem;
+	margin-right: 2rem;
+	color: rgb(var(--primary-font-color));
+}
+
+p.warning-title {
+	color: rgb(var(--primary-title-color));
+	text-align: center;
+	font-size: clamp(2.4rem, calc(2.5vw + 2rem), 6rem);
+	margin-bottom: 0.5em;
+	text-indent: 0px;
+}
+
+.warning-buttons {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+
+.warning-buttons button {
+	min-height: 10vh;
+	margin-left: 4vw;
+	margin-right: 4vw;
+	padding-left: 2vw;
+	padding-right: 2vw;
+	cursor: pointer;
+	font-weight: bold;
+	flex: 1 1 0;
+	transition: .3s;
+}
+
+.warning-buttons button.confirm {
+	background-color: rgb(0, 128, 0);
+	color: rgb(var(--primary-link-color));
+	border: 2px solid rgb(0, 192, 0);
+	border-radius: 10px;
+}
+
+.warning-buttons button.confirm:hover {
+	background-color: rgb(0, 192, 0);
+	color: rgb(var(--primary-link-color));
+	border: 2px solid rgb(0, 255, 0);
+}
+
+.warning-buttons button.deny {
+	background-color: rgb(160, 0, 0);
+	color: rgb(var(--primary-link-color));
+	border: 2px solid rgb(192, 0, 0);
+	border-radius: 10px;
+}
+
+.warning-buttons button.deny:hover {
+	background-color: rgb(224, 0, 0);
+	color: rgb(var(--primary-link-color));
+	border: 2px solid rgb(255, 0, 0);
+	border-radius: 10px;
 }

@@ -35,10 +35,10 @@
 	height: 30px;
 	cursor: pointer;
 	border: 1px solid rgb(var(--primary-border-color));
+	transition: .3s;
 }
 
 .calendar-header button:hover {
-	transition: .3s;
 	background-color: rgb(var(--nav-background-color-hover));
 	border: 1px solid rgb(var(--nav-link-hover-color));
 }
@@ -92,15 +92,21 @@
 	color: rgb(var(--calendar-inactive-date));
 }
 
-.date.has-events:hover {
+.date.has-events {
 	transition: .3s;
+}
+
+.date.has-events:hover {
 	color: rgb(var(--calendar-active-highlight-color));
 	background-color: rgba(var(--nav-background-color-hover), 0.667);
 	cursor: pointer;
 }
 
-.date.inactive.has-events:hover {
+.date.inactive.has-events {
 	transition: .3s;
+}
+
+.date.inactive.has-events:hover {
 	color: rgb(var(--nav-link-color));
 	background-color: rgba(var(--nav-background-color-hover), 0.667);
 	cursor: pointer;
@@ -214,9 +220,12 @@
 	text-decoration-color: rgb(var(--FLAG-yellow-color));
 }
 
+.date.has-events .FLAG-Event {
+	transition: .3s
+}
+
 .date.has-events:hover .FLAG-Event {
 	color: rgb(var(--FLAG-yellow-hover-color));
 	text-decoration-line: underline;
 	text-decoration-color: rgb(var(--FLAG-yellow-hover-color));
-	transition: .3s
 }

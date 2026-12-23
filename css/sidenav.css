@@ -78,15 +78,18 @@
 	justify-content: space-between;
 	align-items: center;
 	width: 100%;
+	transition: .3s;
+}
+
+.wrapper .sidenav li {
+	transition: .3s;
 }
 
 .wrapper .sidenav li:hover {
-	transition: .3s;
 	background-color: rgba(var(--nav-background-color-hover), 0.667);
 }
 
 .wrapper .sidenav a:hover {	
-	transition: .3s;
 	color: rgb(var(--nav-link-hover-color));
 }
 
@@ -137,10 +140,10 @@
 	display: flex;
 	align-items: center;
 	margin: 0 auto;
+	transition: .3s;
 }
 
 .wrapper .sidenav .socials a:hover{
-	transition: .3s;
 	transform: rotate(360deg);
 	background-color: rgb(var(--content-box-background-color));
 }

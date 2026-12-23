@@ -31,10 +31,10 @@
 	border-radius: 8px;
 	border: 1px solid rgb(var(--primary-border-color));
 	padding: 3px;
+	transition: .3s;
 }
 
 .staffpictures a:hover {
-	transition: .3s;
 	background-color: rgba(var(--nav-background-color-hover), 0.667);
 	border-radius: 8px;
 	border: 1px solid rgb(var(--nav-link-hover-color));
@@ -46,10 +46,10 @@
 	max-width: 100%;
 	max-height: 100%;
 	border: 1px solid rgb(var(--primary-border-color));
+	transition: .3s;
 }
 
 .divided_boxes .staffpictures a:hover img {
-	transition: .3s;
 	border: 1px solid rgb(var(--nav-link-hover-color));
 }
 
@@ -217,10 +217,10 @@
 	padding: 10px;
 	border: 1px solid rgb(var(--primary-border-color));
 	background-color: rgba(var(--nav-background-color-normal), 0.667);
+	transition: .3s;
 }
 
 .titleholder-pictures a:hover{
-	transition: .3s;
 	background-color: rgba(var(--nav-background-color-hover), 0.667);
 	border: 1px solid rgb(var(--nav-link-hover-color));
 }
@@ -230,10 +230,10 @@
 	border-radius: 8px;
 	max-width: 100%;
 	border: 1px solid rgb(var(--primary-border-color));
+	transition: .3s;
 }
 
 .titleholder-pictures a img:hover {
-	transition: .3s;
 	border: 1px solid rgb(var(--nav-link-hover-color));
 }
 
@@ -288,6 +288,7 @@
 	border-radius: 8px;
 	border: 1px solid rgb(var(--primary-border-color));
 	padding: 3px;
+	transition: .3s;
 }
 
 .award_container .awards_box a img {
@@ -296,16 +297,15 @@
 	max-width: 100%;
 	max-height: 100%;
 	border: 1px solid rgb(var(--primary-border-color));
+	transition: .3s;
 }
 
 .awards_box a:hover {
-	transition: .3s;
 	background-color: rgba(var(--nav-background-color-hover), 0.667);
 	border-radius: 8px;
 	border: 1px solid rgb(var(--nav-link-hover-color));
 }
 
 .awards_box a:hover img {
-	transition: .3s;
 	border: 1px solid rgb(var(--nav-link-hover-color));
 }
