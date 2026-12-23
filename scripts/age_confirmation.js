@@ -16,7 +16,7 @@ if (!saved || Date.now() > saved.expiresAt) {
         localStorage.setItem(
           'ageConfirmedToken',
           JSON.stringify({
-            token: crypto.randomUUID(),
+            token: 'confirmed',
             expiresAt: Date.now() + 180 * 86400000,
           })
         );
