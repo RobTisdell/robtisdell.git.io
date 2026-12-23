@@ -1,7 +1,7 @@
 const saved = JSON.parse(localStorage.getItem('ageConfirmedToken'));
 
 if (!saved || Date.now() > saved.expiresAt) {
-  fetch('/warning.html')
+  fetch('./warning.html')
     .then((res) => res.text())
     .then((html) => {
       document.body.insertAdjacentHTML('beforeend', html);
