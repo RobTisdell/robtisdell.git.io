@@ -227,8 +227,8 @@
 			jsonData.forEach(entry => {
 				jsonArray.push({
 					jsonPath:`scripts/json/events/${entry.Year}/${entry.GroupName}.json`,
-					imagePath: `scripts/img/events/${entry.GroupName}/${entry.Year}/banners/`,
-					flyerPath: `scripts/img/events/${entry.GroupName}/${entry.Year}/flyers/`
+					imagePath: `img/events/${entry.GroupName}/${entry.Year}/banners/`,
+					flyerPath: `img/events/${entry.GroupName}/${entry.Year}/flyers/`
 				})
 			})
 			return jsonArray
