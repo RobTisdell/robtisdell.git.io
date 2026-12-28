@@ -148,7 +148,7 @@
 window.openDayModal = function(dayEvents, selectedDate) {
 
 	let html = `
-		<span class="close-button">&times</span>
+		<span class="close-button">&times;</span>
 
 		<div class="day-modal-content">
 
@@ -199,7 +199,7 @@ window.openEventModal = function (eventData) {
 		// This generates a basic list if the event in question is exactly 1 day and exactly 1 event.  These are so simple that they don't need much explaining.
 		if (!eventData.Days || eventData.Days && eventData.Part.length === 1) {
 		 listHTML += `
-			<span class = "close-button">&times</span>
+			<span class = "close-button">&times;</span>
 			<div class="contentist">
 				<div class="smalleventcolumn">
 					<img src="${eventData.Image || 'default.png'}">
@@ -220,7 +220,7 @@ window.openEventModal = function (eventData) {
 		// This is where that big stupid helper function is used. This is for the complex events.
 		else {
 		listHTML += `
-			<span class="close-button">&times</span>
+			<span class="close-button">&times;</span>
 			<div class = "contentlist">
 			 		<div class="smalleventcolumn">
 					<img src="${eventData.Image || 'default.png'}">
@@ -236,7 +236,7 @@ window.openEventModal = function (eventData) {
 		listHTML = ``
 		EventModal.style.display = 'flex'
 
-		// I had to rely a lot on generative chat models for this segment, unfortunately.  I didn't know how to animate stuff and the one explanation I found didn't really have a good "Here's how to deal with your complexities".  And I really just needed the list to not populate while being jarring to see. Given more months I could have figured something out, but this was done at the point where most everything else was set and this needed to just be finished.  I am at least commenting on how it works for my own future reference at least.
+		// I had to rely a lot on generative chat models for this segment, unfortunately.  I didn't know how to animate stuff and the one explanation I found didn't really have a good "Here's how to deal with your complexities".  And I really just needed the list to not populate while being jarring to see. Given more months I could have figured something out, but this was done at the point where most everything else was set and this needed to just be finished.  I am at least commenting on how it works for my own future reference.
 		
 		// Kicks all multi-day events into a single variable
 		const subEventsList = ModalContent.querySelectorAll('.multi-day-event')
@@ -300,7 +300,6 @@ window.openEventModal = function (eventData) {
 	})
 
 // --- Sub-event accordion handlers ---
-// --- Sub-event accordion handlers ---
 const subEventBlocks = ModalContent.querySelectorAll('.sub-event-block')
 
 subEventBlocks.forEach(block => {
@@ -335,7 +334,8 @@ subEventBlocks.forEach(block => {
 				toggleText.textContent = 'show details'
 				isAnimating = false
 			}
-		} else {
+		} 
+		else {
 			// OPENING
 			details.style.display = 'block' // Make element visible so scrollHeight can be calculated
 			details.style.height = '0px'
@@ -377,18 +377,17 @@ subEventBlocks.forEach(block => {
     			block.classList.add('active')
 				toggleText.textContent = 'hide details'
     			isAnimating = false
-}
+			}
 		}
 	})
 })
-
 }
 
-	// Opens Modal window for titleholders.	Simply displays the full-res version of the display image.
+// Opens Modal window for titleholders.	Simply displays the full-res version of the display image.
 
 	window.openImageModal = function (imgPath) {
 		ModalContent.innerHTML = `
-			<span class="close-button">&times</span>
+			<span class="close-button">&times;</span>
 			<div class="modal-image-container">
 				<img src="${imgPath}">
 			</div>
@@ -436,31 +435,46 @@ subEventBlocks.forEach(block => {
 		openImageModal(fullImagePath)
 	})
 
-		document.addEventListener('click', (event) => {
-		const eventLink = event.target.closest('.event-link')
-		if (eventLink) {
+	document.addEventListener('click', function (event) {
+		const link = event.target.closest('.landing-link')
+		
+		// Failure case.	Should never happen, but if there's no link data...
+		if (!link) return
 
-			// Kills the normal function of links and substitute our own.
-			event.preventDefault()
+		event.preventDefault()
 
-			// Looks for event ID and we'll use that to populate the modal window.
-			const eventId = eventLink.dataset.eventId
+		// Check for the image path.	If it doesn't exist, this is a failure case.
+		const img = link.querySelector('img')
+		if (!img) return
 
-			const eventDetails = eventData.find(event => event.ID.toString() === eventId)
+		// Does the actual replacing of the thumbnail directory to the FullSize directory.
+		openImageModal('img/Flag2026Photo.jpg')
+	})
 
-			// Opens the modal window or error out if the modal isn't found
-			if (eventDetails) {
-				if (typeof window.openEventModal === 'function') {
-					window.openEventModal(eventDetails)
-				}
-				else {
-					console.error("Error: window.openEventModal is not defined. Ensure modal.js is loaded.")
-				}
-			} 
+	document.addEventListener('click', (event) => {
+	const eventLink = event.target.closest('.event-link')
+	if (eventLink) {
 
-			else {
-				console.warn(`Event with ID ${eventId} not found.`)
+		// Kills the normal function of links and substitute our own.
+		event.preventDefault()
+
+		// Looks for event ID and we'll use that to populate the modal window.
+		const eventId = eventLink.dataset.eventId
+
+		const eventDetails = eventData.find(event => event.ID.toString() === eventId)
+
+		// Opens the modal window or error out if the modal isn't found
+		if (eventDetails) {
+			if (typeof window.openEventModal === 'function') {
+				window.openEventModal(eventDetails)
 			}
+			else {
+				console.error("Error: window.openEventModal is not defined. Ensure modal.js is loaded.")
+			}
+		} 
+		else {
+			console.warn(`Event with ID ${eventId} not found.`)
+		}
 		}
 	})
 

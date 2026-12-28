@@ -270,6 +270,8 @@ body::before {
 	z-index: 10;
 }
 
+/* Warning popup for 21+ */
+
 .warning {
 	border: 5px solid rgb(var(--primary-border-color));
 	background-color: rgb(var(--primary-background-color));

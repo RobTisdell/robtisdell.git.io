@@ -36,7 +36,6 @@
 
 .staffpictures a:hover {
 	background-color: rgba(var(--nav-background-color-hover), 0.667);
-	border-radius: 8px;
 	border: 1px solid rgb(var(--nav-link-hover-color));
 }
 

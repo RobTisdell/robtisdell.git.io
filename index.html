@@ -6,6 +6,7 @@
 		<link rel="stylesheet" media="screen and (min-width: 801px)" href="css/sidenav.css">
 		<link rel="stylesheet" href="css/landing_page.css">
 		<link rel="stylesheet" media="screen and (max-width: 800px)" href="css/topnav.css">
+		<link rel="stylesheet" href="css/modal.css">
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 		<link rel="icon" type="image/svg+xml" href="img/flag_logo_cartoon.svg">
 		<title>Fits Like a Glove</title>
@@ -17,10 +18,18 @@
 			<div class="content fade-container" id="Main_Content">
 				<article>
 					<p class="title">Welcome to Fits Like a Glove</p>
-					<div class="landing"><img src="img/Flag2026Photo.jpg" alt="FLAG Logo"></div>
+					<div class="landing">
+						<a href="#" class="landing-link">
+							<img src="img/Flag2026Photo.jpg" alt="FLAG Logo"></a>
+					</div>
+			</div>
 				</article>
+				<div id="EventModal" class="modal">
+					<div class="modal-content"></div>
+				</div>
 			</div>
 		</div>
+		<script src="scripts/modal.js"></script>
 		<script src="scripts/age_confirmation.js"></script>
 		<script src="scripts/navigation.js"></script>
 		<script src="scripts/fade_handler.js"></script>

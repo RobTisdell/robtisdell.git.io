@@ -9,8 +9,27 @@ body.landing-page-no-scroll {
 	display: flex;
 }
 
-.landing img {
-	object-fit: contain;
+.landing-link {
+	height: 60vh;
+	border-radius: 8px;
+	border: 1px solid rgb(var(--primary-border-color));
+	padding: 2vh;
+	background-color: rgba(var(--nav-background-color-normal), 0.667);
+	transition: .3s;
+}
+
+.landing-link:hover {
+	background-color: rgba(var(--nav-background-color-hover), 0.667);
+	border: 1px solid rgb(var(--nav-link-hover-color));
+}
+
+.landing-link img {
+	border-radius: 8px;
+	max-width: 100%;
+}
+
+.divided_boxes .staffpictures a:hover img {
+	border: 1px solid rgb(var(--nav-link-hover-color));
 }
 
 @media (min-width: 801px) {
