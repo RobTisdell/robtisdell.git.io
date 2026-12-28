@@ -1,3 +1,6 @@
+const TOPNAV_CACHE_KEY = "cachedTopnav_v2"
+const SIDEBAR_CACHE_KEY = "cachedSidebar_v2"
+
 // ===============================
 // Load TOPNAV (mobile header)
 // ===============================
@@ -5,19 +8,24 @@ function loadTopnav() {
 	const container = document.getElementById("topnav-container")
 	if (!container) return
 
-	const cached = sessionStorage.getItem("cachedTopnav")
+	const cached = sessionStorage.getItem(TOPNAV_CACHE_KEY)
 	if (cached) {
 		container.innerHTML = cached
 		attachMobileMenuListeners()
+		if (typeof attachFadeListeners === "function") attachFadeListeners()
 		return
 	}
 
-	fetch("topnav.html")
-		.then(r => r.text())
+	fetch("/topnav.html", { cache: "no-cache" })
+		.then(r => {
+			if (!r.ok) throw new Error(`HTTP ${r.status}`)
+			return r.text()
+		})
 		.then(html => {
 			container.innerHTML = html
-			sessionStorage.setItem("cachedTopnav", html)
+			sessionStorage.setItem(TOPNAV_CACHE_KEY, html)
 			attachMobileMenuListeners()
+			if (typeof attachFadeListeners === "function") attachFadeListeners()
 		})
 		.catch(err => console.error("Topnav failed to load:", err))
 }
@@ -29,7 +37,7 @@ function loadSidebar() {
 	const container = document.getElementById("sidenav-container")
 	if (!container) return
 
-	const cached = sessionStorage.getItem("cachedSidebar")
+	const cached = sessionStorage.getItem(SIDEBAR_CACHE_KEY)
 	if (cached) {
 		container.innerHTML = cached
 		highlightActivePage()
@@ -37,11 +45,14 @@ function loadSidebar() {
 		return
 	}
 
-	fetch("sidenav.html")
-		.then(r => r.text())
+	fetch("/sidenav.html", { cache: "no-cache" })
+		.then(r => {
+			if (!r.ok) throw new Error(`HTTP ${r.status}`)
+			return r.text()
+		})
 		.then(html => {
 			container.innerHTML = html
-			sessionStorage.setItem("cachedSidebar", html)
+			sessionStorage.setItem(SIDEBAR_CACHE_KEY, html)
 			highlightActivePage()
 			if (typeof attachFadeListeners === "function") attachFadeListeners()
 		})

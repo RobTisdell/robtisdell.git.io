@@ -5,23 +5,36 @@ function attachFadeListeners() {
 	if (!container) return
 
 	document.querySelectorAll("a").forEach(link => {
-		const href = link.getAttribute("href")
+		const rawHref = link.getAttribute("href")
 
-		// Skip anchors, JS links, external links, and blank targets
-		if (!href || href.startsWith("#") || link.target === "_blank") return
+		// Skip empty, hash, JS/mailto/tel, blank-target, and external links
+		if (
+			!rawHref ||
+			rawHref.startsWith("#") ||
+			rawHref.startsWith("javascript:") ||
+			link.target === "_blank" ||
+			link.origin !== window.location.origin
+		) {
+			return
+		}
 
 		// Prevent double-binding
 		if (link.dataset.fadeBound === "true") return
 		link.dataset.fadeBound = "true"
 
 		link.addEventListener("click", event => {
+			// Let Ctrl/Cmd/Shift/Alt-clicks behave like normal browser clicks
+			if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+
 			event.preventDefault()
 
 			container.classList.remove("fade-in")
 			container.classList.add("fade-out")
 
+			const destination = link.href
+
 			setTimeout(() => {
-				window.location = href
+				window.location.href = destination
 			}, 300) // match CSS transition duration
 		})
 	})
