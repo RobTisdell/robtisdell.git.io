@@ -276,7 +276,6 @@ body::before {
 	border: 5px solid rgb(var(--primary-border-color));
 	background-color: rgb(var(--primary-background-color));
 	border-radius: 10px;
-	padding: 2vw;
 }
 
 .warning p {
@@ -338,4 +337,16 @@ p.warning-title {
 	color: rgb(var(--primary-link-color));
 	border: 2px solid rgb(255, 0, 0);
 	border-radius: 10px;
+}
+
+@media (min-width: 801px) {
+	.warning {
+		padding: 2vw;
+	}
+}
+
+@media (max-width: 800px) {
+	.warning {
+		padding: 0.5vw;
+	}
 }

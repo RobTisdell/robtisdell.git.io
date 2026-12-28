@@ -3,14 +3,17 @@ body.landing-page-no-scroll {
 }
 
 .landing {
-	height: 50vh;
+	display: flex;
 	justify-content: center;
 	align-items: center;
-	display: flex;
 }
 
 .landing-link {
-	height: 60vh;
+	box-sizing: border-box;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	max-width: 100%;
 	border-radius: 8px;
 	border: 1px solid rgb(var(--primary-border-color));
 	padding: 2vh;
@@ -24,8 +27,12 @@ body.landing-page-no-scroll {
 }
 
 .landing-link img {
+	display: block;
 	border-radius: 8px;
 	max-width: 100%;
+	width: auto;
+	height: auto;
+	object-fit: contain;
 }
 
 .divided_boxes .staffpictures a:hover img {
@@ -33,19 +40,13 @@ body.landing-page-no-scroll {
 }
 
 @media (min-width: 801px) {
-
-	.landing {
-		height: 70vh;
-	}
-
-	.landing img {
-		height: 100%;
-		width: auto;
+	.landing-link img {
+		max-height: 60vh;
 	}
 }
 
 @media (max-width: 800px) {
-	.landing img {
-		height: 35vh;
+	.landing-link img {
+		max-height: 80vh;
 	}
 }
