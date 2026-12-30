@@ -14,11 +14,11 @@
 		{
 			"PartID": "2027_Event_1_Part_1",
 			"StartTime": "12:00",
-			"EndTime": "5:00",
+			"EndTime": "3:30",
 			"Location": {
-				"Place": "Eagle's Nest",
-				"URL": "https://www.facebook.com/Providencehealthclub/",
-				"Address": "257 Weybosset St, Providence RI"
+				"Place": "Shake & Spear",
+				"URL": "https://www.shakeandspeare.com/",
+				"Address": "255 Weybosset St, Providence RI"
 				}
 		}
 	],
